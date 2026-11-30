@@ -2061,6 +2061,13 @@
 
     function formatScoreForWinner(m, perspectiveId) {
       const isP1 = m.p1 === perspectiveId;
+      if (m.stb && Array.isArray(m.stb[0])) {
+        return m.stb.map(([s1, s2]) => {
+          const sa = isP1 ? s1 : s2;
+          const sb = isP1 ? s2 : s1;
+          return `STB ${sa}-${sb}`;
+        });
+      }
       return m.sets.map(([g1, g2], idx) => {
         const a = isP1 ? g1 : g2;
         const b = isP1 ? g2 : g1;
@@ -2846,21 +2853,28 @@
         const winSoft = aWon ? 'emerald-soft' : 'clay-soft';
 
         const isWinnerP1 = m.p1 === winner.id;
-        const setPills = m.sets.map(([g1, g2], sIdx) => {
-          const wg = isWinnerP1 ? g1 : g2;
-          const lg = isWinnerP1 ? g2 : g1;
-          const isStbSet = sIdx === 2 && m.isStb;
-          const wonSet = wg > lg;
-          if (isStbSet) {
-            if (m.stb) {
-              const wstb = isWinnerP1 ? m.stb[0] : m.stb[1];
-              const lstb = isWinnerP1 ? m.stb[1] : m.stb[0];
-              return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score exact : ${wstb}–${lstb} ; comptabilisé 1–0 au classement Ligue)">STB ${wstb}–${lstb}</span>`;
-            }
-            return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score détaillé non renseigné ; comptabilisé 1–0 au classement Ligue)">STB</span>`;
-          }
-          return `<span class="set-pill tabular-nums ${wonSet ? '' : 'set-pill-lost'}">${wg}–${lg}</span>`;
-        }).join('');
+        const setPills = (m.stb && Array.isArray(m.stb[0]))
+          ? m.stb.map(([s1, s2]) => {
+              const wstb = isWinnerP1 ? s1 : s2;
+              const lstb = isWinnerP1 ? s2 : s1;
+              const wonStb = wstb > lstb;
+              return `<span class="set-pill tabular-nums homonym-badge ${wonStb ? '' : 'set-pill-lost'}" title="Super Tie-Break (score exact : ${wstb}–${lstb} ; comptabilisé 1 set / 1 jeu au classement Ligue)">STB ${wstb}–${lstb}</span>`;
+            }).join('')
+          : m.sets.map(([g1, g2], sIdx) => {
+              const wg = isWinnerP1 ? g1 : g2;
+              const lg = isWinnerP1 ? g2 : g1;
+              const isStbSet = sIdx === 2 && m.isStb;
+              const wonSet = wg > lg;
+              if (isStbSet) {
+                if (m.stb) {
+                  const wstb = isWinnerP1 ? m.stb[0] : m.stb[1];
+                  const lstb = isWinnerP1 ? m.stb[1] : m.stb[0];
+                  return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score exact : ${wstb}–${lstb} ; comptabilisé 1–0 au classement Ligue)">STB ${wstb}–${lstb}</span>`;
+                }
+                return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score détaillé non renseigné ; comptabilisé 1–0 au classement Ligue)">STB</span>`;
+              }
+              return `<span class="set-pill tabular-nums ${wonSet ? '' : 'set-pill-lost'}">${wg}–${lg}</span>`;
+            }).join('');
 
         const flags = [];
         if (m.isStb) flags.push(`<span class="tag tag-xs homonym-badge">Super TB</span>`);
@@ -4183,21 +4197,28 @@
               const opp = PLAYER_BY_ID.get(m.p1 === p.id ? m.p2 : m.p1);
               const isP1 = m.p1 === p.id;
 
-              const setPills = m.sets.map(([g1, g2], sIdx) => {
-                const pg = isP1 ? g1 : g2;
-                const og = isP1 ? g2 : g1;
-                const isStbSet = sIdx === 2 && m.isStb;
-                const wonSet = pg > og;
-                if (isStbSet) {
-                  if (m.stb) {
-                    const pstb = isP1 ? m.stb[0] : m.stb[1];
-                    const ostb = isP1 ? m.stb[1] : m.stb[0];
-                    return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score exact)">STB ${pstb}–${ostb}</span>`;
-                  }
-                  return `<span class="set-pill tabular-nums homonym-badge">STB</span>`;
-                }
-                return `<span class="set-pill tabular-nums ${wonSet ? '' : 'set-pill-lost'}">${pg}–${og}</span>`;
-              }).join('');
+              const setPills = (m.stb && Array.isArray(m.stb[0]))
+                ? m.stb.map(([s1, s2]) => {
+                    const pstb = isP1 ? s1 : s2;
+                    const ostb = isP1 ? s2 : s1;
+                    const wonStb = pstb > ostb;
+                    return `<span class="set-pill tabular-nums homonym-badge ${wonStb ? '' : 'set-pill-lost'}" title="Super Tie-Break (score exact : ${pstb}–${ostb} ; comptabilisé 1 set / 1 jeu au classement Ligue)">STB ${pstb}–${ostb}</span>`;
+                  }).join('')
+                : m.sets.map(([g1, g2], sIdx) => {
+                    const pg = isP1 ? g1 : g2;
+                    const og = isP1 ? g2 : g1;
+                    const isStbSet = sIdx === 2 && m.isStb;
+                    const wonSet = pg > og;
+                    if (isStbSet) {
+                      if (m.stb) {
+                        const pstb = isP1 ? m.stb[0] : m.stb[1];
+                        const ostb = isP1 ? m.stb[1] : m.stb[0];
+                        return `<span class="set-pill tabular-nums homonym-badge" title="Super Tie-Break (score exact)">STB ${pstb}–${ostb}</span>`;
+                      }
+                      return `<span class="set-pill tabular-nums homonym-badge">STB</span>`;
+                    }
+                    return `<span class="set-pill tabular-nums ${wonSet ? '' : 'set-pill-lost'}">${pg}–${og}</span>`;
+                  }).join('');
 
               const flags = [];
               if (m.isStb) flags.push(`<span class="tag tag-xs homonym-badge">Super TB</span>`);
@@ -4664,7 +4685,7 @@
       titles.sort((a, b) => b.count - a.count || b.etoileCount - a.etoileCount || b.player.stats.w - a.player.stats.w);
 
       const craziestStbs = MATCHES
-        .filter(m => m.stb && m.stb.length === 2)
+        .filter(m => m.stb && m.stb.length === 2 && typeof m.stb[0] === 'number')
         .map(m => {
           const winner = PLAYER_BY_ID.get(m.w);
           const loser = PLAYER_BY_ID.get(m.w === m.p1 ? m.p2 : m.p1);
