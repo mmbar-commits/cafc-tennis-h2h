@@ -1,15 +1,15 @@
 {
   "meta": {
     "total_players": 268,
-    "total_matches": 5323,
-    "ligue_matches": 5323,
-    "total_pairs": 3368,
+    "total_matches": 5339,
+    "ligue_matches": 5339,
+    "total_pairs": 3372,
     "seasons_count": 14,
     "current_season_id": "s14",
     "current_season_label": "Automne 2026",
-    "current_season_as_of": "30.11.2026",
-    "stb_total": 856,
-    "stb_exact_count": 849,
+    "current_season_as_of": "01.12.2026",
+    "stb_total": 864,
+    "stb_exact_count": 857,
     "phones_masked": true,
     "homonym_groups": [
       {
@@ -227,9 +227,9 @@
       "order": 14,
       "label": "Automne 2026",
       "type": "ligue",
-      "matches": 448,
-      "in_progress": true,
-      "as_of": "30.11.2026",
+      "matches": 464,
+      "in_progress": false,
+      "as_of": "01.12.2026",
       "months": 3
     }
   ],
@@ -496,11 +496,11 @@
           "lbl": "Automne 2026",
           "div": "Division 2",
           "dr": 2,
-          "rk": 3,
+          "rk": 4,
           "j": 9,
           "ds": -1,
           "dg": -13,
-          "pts": 22
+          "pts": 23
         }
       ],
       "current_div": "Division 2",
@@ -851,19 +851,19 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 85,
+        "m": 86,
         "w": 38,
-        "l": 47,
-        "sw": 89,
-        "sl": 103,
-        "gw": 787,
-        "gl": 853,
+        "l": 48,
+        "sw": 90,
+        "sl": 105,
+        "gw": 797,
+        "gl": 864,
         "stb_w": 5,
-        "stb_l": 7,
+        "stb_l": 8,
         "tb_w": 8,
         "tb_l": 6,
         "s3_w": 9,
-        "s3_l": 13,
+        "s3_l": 14,
         "bagels_w": 1,
         "bagels_l": 7
       },
@@ -1030,11 +1030,11 @@
           "lbl": "Automne 2026",
           "div": "Division 2",
           "dr": 2,
-          "rk": 7,
-          "j": 8,
-          "ds": -2,
-          "dg": -9,
-          "pts": 16
+          "rk": 6,
+          "j": 9,
+          "ds": -3,
+          "dg": -10,
+          "pts": 18
         }
       ],
       "current_div": "Division 2",
@@ -1301,16 +1301,16 @@
       "first_season": "Hiver 2025",
       "seasons_count": 6,
       "stats": {
-        "m": 44,
-        "w": 27,
-        "l": 17,
-        "sw": 61,
-        "sl": 41,
-        "gw": 495,
-        "gl": 444,
+        "m": 46,
+        "w": 28,
+        "l": 18,
+        "sw": 63,
+        "sl": 43,
+        "gw": 510,
+        "gl": 463,
         "stb_w": 2,
         "stb_l": 1,
-        "tb_w": 4,
+        "tb_w": 5,
         "tb_l": 4,
         "s3_w": 7,
         "s3_l": 7,
@@ -1384,11 +1384,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 3,
-          "j": 7,
+          "rk": 2,
+          "j": 9,
           "ds": 3,
-          "dg": 10,
-          "pts": 18
+          "dg": 6,
+          "pts": 23
         }
       ],
       "current_div": "Division 1",
@@ -1636,7 +1636,7 @@
           "j": 9,
           "ds": 3,
           "dg": 18,
-          "pts": 23
+          "pts": 24
         }
       ],
       "current_div": "Division 3",
@@ -1655,19 +1655,19 @@
       "first_season": "Été 2025",
       "seasons_count": 5,
       "stats": {
-        "m": 26,
+        "m": 29,
         "w": 4,
-        "l": 22,
-        "sw": 11,
-        "sl": 45,
-        "gw": 161,
-        "gl": 295,
+        "l": 25,
+        "sw": 12,
+        "sl": 51,
+        "gw": 182,
+        "gl": 330,
         "stb_w": 1,
-        "stb_l": 1,
+        "stb_l": 2,
         "tb_w": 0,
-        "tb_l": 1,
+        "tb_l": 2,
         "s3_w": 1,
-        "s3_l": 3,
+        "s3_l": 4,
         "bagels_w": 1,
         "bagels_l": 6
       },
@@ -1727,10 +1727,10 @@
           "div": "Division 9",
           "dr": 9,
           "rk": 9,
-          "j": 3,
-          "ds": -6,
-          "dg": -18,
-          "pts": 5
+          "j": 6,
+          "ds": -11,
+          "dg": -32,
+          "pts": 8
         }
       ],
       "current_div": "Division 9",
@@ -2364,7 +2364,7 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 5,
+          "rk": 6,
           "j": 5,
           "ds": -2,
           "dg": -19,
@@ -2387,13 +2387,13 @@
       "first_season": "Automne 2024",
       "seasons_count": 7,
       "stats": {
-        "m": 52,
+        "m": 53,
         "w": 35,
-        "l": 17,
+        "l": 18,
         "sw": 75,
-        "sl": 48,
-        "gw": 596,
-        "gl": 494,
+        "sl": 50,
+        "gw": 599,
+        "gl": 506,
         "stb_w": 3,
         "stb_l": 0,
         "tb_w": 5,
@@ -2482,11 +2482,11 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 6,
-          "j": 7,
-          "ds": -6,
-          "dg": -14,
-          "pts": 13
+          "rk": 5,
+          "j": 8,
+          "ds": -8,
+          "dg": -23,
+          "pts": 14
         }
       ],
       "current_div": "Division Étoile",
@@ -2815,13 +2815,13 @@
       "first_season": "Hiver 2023",
       "seasons_count": 12,
       "stats": {
-        "m": 81,
+        "m": 82,
         "w": 46,
-        "l": 35,
+        "l": 36,
         "sw": 99,
-        "sl": 81,
-        "gw": 818,
-        "gl": 709,
+        "sl": 83,
+        "gw": 825,
+        "gl": 722,
         "stb_w": 2,
         "stb_l": 5,
         "tb_w": 6,
@@ -2970,11 +2970,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 6,
-          "j": 7,
-          "ds": -2,
-          "dg": -4,
-          "pts": 13
+          "rk": 7,
+          "j": 8,
+          "ds": -4,
+          "dg": -10,
+          "pts": 14
         }
       ],
       "current_div": "Division 1",
@@ -3182,7 +3182,7 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 8,
+          "rk": 9,
           "j": 6,
           "ds": 0,
           "dg": -7,
@@ -3746,7 +3746,7 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 7,
+          "rk": 8,
           "j": 6,
           "ds": -6,
           "dg": -29,
@@ -4053,18 +4053,18 @@
       "first_season": "Été 2023",
       "seasons_count": 11,
       "stats": {
-        "m": 69,
-        "w": 43,
+        "m": 70,
+        "w": 44,
         "l": 26,
-        "sw": 97,
-        "sl": 63,
-        "gw": 668,
-        "gl": 524,
-        "stb_w": 11,
+        "sw": 99,
+        "sl": 64,
+        "gw": 681,
+        "gl": 536,
+        "stb_w": 12,
         "stb_l": 7,
         "tb_w": 6,
         "tb_l": 3,
-        "s3_w": 12,
+        "s3_w": 13,
         "s3_l": 14,
         "bagels_w": 11,
         "bagels_l": 1
@@ -4196,11 +4196,11 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 4,
-          "j": 7,
-          "ds": -1,
-          "dg": 0,
-          "pts": 13
+          "rk": 3,
+          "j": 8,
+          "ds": 0,
+          "dg": 1,
+          "pts": 16
         }
       ],
       "current_div": "Division Étoile",
@@ -4874,7 +4874,7 @@
           "j": 9,
           "ds": 1,
           "dg": 12,
-          "pts": 19
+          "pts": 20
         }
       ],
       "current_div": "Division 3",
@@ -6107,19 +6107,19 @@
       "first_season": "Printemps 2023",
       "seasons_count": 13,
       "stats": {
-        "m": 86,
+        "m": 87,
         "w": 66,
-        "l": 20,
-        "sw": 138,
-        "sl": 53,
-        "gw": 977,
-        "gl": 650,
+        "l": 21,
+        "sw": 139,
+        "sl": 55,
+        "gw": 986,
+        "gl": 661,
         "stb_w": 7,
-        "stb_l": 3,
+        "stb_l": 4,
         "tb_w": 9,
         "tb_l": 7,
         "s3_w": 13,
-        "s3_l": 7,
+        "s3_l": 8,
         "bagels_w": 19,
         "bagels_l": 1
       },
@@ -6275,10 +6275,10 @@
           "div": "Division 5",
           "dr": 5,
           "rk": 2,
-          "j": 8,
-          "ds": 9,
-          "dg": 33,
-          "pts": 22
+          "j": 9,
+          "ds": 8,
+          "dg": 31,
+          "pts": 24
         }
       ],
       "current_div": "Division 5",
@@ -6750,7 +6750,7 @@
           "j": 9,
           "ds": -3,
           "dg": -3,
-          "pts": 19
+          "pts": 20
         }
       ],
       "current_div": "Division 4",
@@ -6952,7 +6952,7 @@
           "j": 9,
           "ds": -11,
           "dg": -43,
-          "pts": 16
+          "pts": 17
         }
       ],
       "current_div": "Division 4",
@@ -8184,7 +8184,7 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 5,
+          "rk": 8,
           "j": 5,
           "ds": 3,
           "dg": 12,
@@ -8360,7 +8360,7 @@
           "lbl": "Automne 2026",
           "div": "Division 8",
           "dr": 8,
-          "rk": 7,
+          "rk": 8,
           "j": 5,
           "ds": -1,
           "dg": -4,
@@ -8571,19 +8571,19 @@
       "first_season": "Printemps/Été 2026",
       "seasons_count": 2,
       "stats": {
-        "m": 13,
+        "m": 14,
         "w": 5,
-        "l": 8,
-        "sw": 14,
-        "sl": 17,
-        "gw": 111,
-        "gl": 114,
+        "l": 9,
+        "sw": 15,
+        "sl": 19,
+        "gw": 119,
+        "gl": 122,
         "stb_w": 1,
-        "stb_l": 4,
+        "stb_l": 5,
         "tb_w": 0,
         "tb_l": 0,
         "s3_w": 1,
-        "s3_l": 4,
+        "s3_l": 5,
         "bagels_w": 0,
         "bagels_l": 0
       },
@@ -8606,11 +8606,11 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 3,
-          "j": 7,
-          "ds": 6,
+          "rk": 4,
+          "j": 8,
+          "ds": 5,
           "dg": 24,
-          "pts": 20
+          "pts": 21
         }
       ],
       "current_div": "Division 5",
@@ -9736,7 +9736,7 @@
           "j": 9,
           "ds": 8,
           "dg": 18,
-          "pts": 26
+          "pts": 27
         }
       ],
       "current_div": "Division 3",
@@ -9984,7 +9984,7 @@
           "j": 9,
           "ds": 3,
           "dg": 7,
-          "pts": 24
+          "pts": 25
         }
       ],
       "current_div": "Division 8",
@@ -10086,7 +10086,7 @@
           "lbl": "Automne 2026",
           "div": "Division 10",
           "dr": 10,
-          "rk": 2,
+          "rk": 3,
           "j": 8,
           "ds": 14,
           "dg": 45,
@@ -10914,7 +10914,7 @@
           "j": 9,
           "ds": 2,
           "dg": 3,
-          "pts": 22
+          "pts": 23
         }
       ],
       "current_div": "Division 10",
@@ -11076,7 +11076,7 @@
           "lbl": "Automne 2026",
           "div": "Division 7",
           "dr": 7,
-          "rk": 6,
+          "rk": 7,
           "j": 7,
           "ds": 0,
           "dg": 0,
@@ -11336,7 +11336,7 @@
           "lbl": "Automne 2026",
           "div": "Division 8",
           "dr": 8,
-          "rk": 8,
+          "rk": 10,
           "j": 6,
           "ds": -10,
           "dg": -28,
@@ -11581,19 +11581,19 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 95,
+        "m": 96,
         "w": 30,
-        "l": 65,
-        "sw": 77,
-        "sl": 141,
-        "gw": 833,
-        "gl": 1040,
+        "l": 66,
+        "sw": 78,
+        "sl": 143,
+        "gw": 843,
+        "gl": 1052,
         "stb_w": 8,
-        "stb_l": 10,
+        "stb_l": 11,
         "tb_w": 9,
         "tb_l": 14,
         "s3_w": 11,
-        "s3_l": 18,
+        "s3_l": 19,
         "bagels_w": 3,
         "bagels_l": 10
       },
@@ -11760,11 +11760,11 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 8,
-          "j": 6,
-          "ds": -7,
-          "dg": -19,
-          "pts": 10
+          "rk": 5,
+          "j": 7,
+          "ds": -8,
+          "dg": -21,
+          "pts": 11
         }
       ],
       "current_div": "Division 6",
@@ -11906,7 +11906,7 @@
           "j": 9,
           "ds": -9,
           "dg": -34,
-          "pts": 16
+          "pts": 17
         }
       ],
       "current_div": "Division 3",
@@ -12183,18 +12183,18 @@
       "first_season": "Été 2024",
       "seasons_count": 8,
       "stats": {
-        "m": 51,
-        "w": 25,
+        "m": 52,
+        "w": 26,
         "l": 26,
-        "sw": 59,
-        "sl": 59,
-        "gw": 510,
-        "gl": 496,
-        "stb_w": 6,
+        "sw": 61,
+        "sl": 60,
+        "gw": 521,
+        "gl": 505,
+        "stb_w": 7,
         "stb_l": 6,
         "tb_w": 5,
         "tb_l": 7,
-        "s3_w": 7,
+        "s3_w": 8,
         "s3_l": 9,
         "bagels_w": 3,
         "bagels_l": 3
@@ -12290,11 +12290,11 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 7,
-          "j": 4,
-          "ds": 4,
-          "dg": 10,
-          "pts": 12
+          "rk": 5,
+          "j": 5,
+          "ds": 5,
+          "dg": 12,
+          "pts": 15
         }
       ],
       "current_div": "Division 5",
@@ -12359,19 +12359,19 @@
       "first_season": "Automne 2023",
       "seasons_count": 9,
       "stats": {
-        "m": 49,
-        "w": 32,
-        "l": 17,
-        "sw": 72,
-        "sl": 39,
-        "gw": 489,
-        "gl": 364,
+        "m": 52,
+        "w": 33,
+        "l": 19,
+        "sw": 75,
+        "sl": 43,
+        "gw": 510,
+        "gl": 386,
         "stb_w": 3,
-        "stb_l": 8,
+        "stb_l": 9,
         "tb_w": 5,
-        "tb_l": 1,
+        "tb_l": 2,
         "s3_w": 5,
-        "s3_l": 9,
+        "s3_l": 10,
         "bagels_w": 5,
         "bagels_l": 4
       },
@@ -12478,11 +12478,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 10,
-          "j": 2,
-          "ds": 0,
-          "dg": 1,
-          "pts": 4
+          "rk": 9,
+          "j": 5,
+          "ds": -1,
+          "dg": 0,
+          "pts": 9
         }
       ],
       "current_div": "Division 1",
@@ -13089,18 +13089,18 @@
       "first_season": "Printemps 2023",
       "seasons_count": 11,
       "stats": {
-        "m": 60,
-        "w": 32,
+        "m": 61,
+        "w": 33,
         "l": 28,
-        "sw": 72,
-        "sl": 64,
-        "gw": 570,
-        "gl": 506,
-        "stb_w": 9,
+        "sw": 74,
+        "sl": 65,
+        "gw": 580,
+        "gl": 515,
+        "stb_w": 10,
         "stb_l": 8,
         "tb_w": 4,
         "tb_l": 2,
-        "s3_w": 9,
+        "s3_w": 10,
         "s3_l": 8,
         "bagels_w": 12,
         "bagels_l": 1
@@ -13232,11 +13232,11 @@
           "lbl": "Automne 2026",
           "div": "Division 8",
           "dr": 8,
-          "rk": 10,
-          "j": 5,
-          "ds": -6,
-          "dg": -18,
-          "pts": 7
+          "rk": 7,
+          "j": 6,
+          "ds": -5,
+          "dg": -17,
+          "pts": 10
         }
       ],
       "current_div": "Division 8",
@@ -14020,7 +14020,7 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 5,
+          "rk": 6,
           "j": 4,
           "ds": 1,
           "dg": 5,
@@ -14150,11 +14150,11 @@
           "lbl": "Automne 2026",
           "div": "Division 7",
           "dr": 7,
-          "rk": 7,
+          "rk": 6,
           "j": 9,
           "ds": -9,
           "dg": -15,
-          "pts": 16
+          "pts": 17
         }
       ],
       "current_div": "Division 7",
@@ -14301,19 +14301,19 @@
       "first_season": "Été 2023",
       "seasons_count": 12,
       "stats": {
-        "m": 78,
+        "m": 79,
         "w": 40,
-        "l": 38,
-        "sw": 99,
-        "sl": 89,
-        "gw": 836,
-        "gl": 791,
+        "l": 39,
+        "sw": 100,
+        "sl": 91,
+        "gw": 848,
+        "gl": 804,
         "stb_w": 3,
-        "stb_l": 8,
+        "stb_l": 9,
         "tb_w": 7,
         "tb_l": 5,
         "s3_w": 13,
-        "s3_l": 20,
+        "s3_l": 21,
         "bagels_w": 5,
         "bagels_l": 3
       },
@@ -14456,11 +14456,11 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 8,
-          "j": 6,
-          "ds": 1,
-          "dg": 4,
-          "pts": 12
+          "rk": 6,
+          "j": 7,
+          "ds": 0,
+          "dg": 3,
+          "pts": 13
         }
       ],
       "current_div": "Division Étoile",
@@ -14828,7 +14828,7 @@
           "j": 9,
           "ds": -7,
           "dg": -26,
-          "pts": 17
+          "pts": 18
         }
       ],
       "current_div": "Division 3",
@@ -15246,7 +15246,7 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 5,
+          "rk": 8,
           "j": 7,
           "ds": -5,
           "dg": -17,
@@ -15766,11 +15766,11 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 10,
+          "rk": 8,
           "j": 9,
           "ds": -17,
           "dg": -57,
-          "pts": 12
+          "pts": 13
         }
       ],
       "current_div": "Division 5",
@@ -16168,7 +16168,7 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 5,
+          "rk": 6,
           "j": 6,
           "ds": -1,
           "dg": -7,
@@ -16685,18 +16685,18 @@
       "first_season": "Été 2024",
       "seasons_count": 8,
       "stats": {
-        "m": 54,
-        "w": 41,
+        "m": 55,
+        "w": 42,
         "l": 13,
-        "sw": 88,
-        "sl": 33,
-        "gw": 619,
-        "gl": 395,
-        "stb_w": 4,
+        "sw": 90,
+        "sl": 34,
+        "gw": 631,
+        "gl": 405,
+        "stb_w": 5,
         "stb_l": 2,
         "tb_w": 3,
         "tb_l": 2,
-        "s3_w": 7,
+        "s3_w": 8,
         "s3_l": 6,
         "bagels_w": 10,
         "bagels_l": 2
@@ -16792,11 +16792,11 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 4,
-          "j": 5,
-          "ds": -2,
-          "dg": -2,
-          "pts": 11
+          "rk": 3,
+          "j": 6,
+          "ds": -1,
+          "dg": 0,
+          "pts": 14
         }
       ],
       "current_div": "Division 6",
@@ -17193,18 +17193,18 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 89,
-        "w": 39,
+        "m": 90,
+        "w": 40,
         "l": 50,
-        "sw": 84,
-        "sl": 118,
-        "gw": 727,
-        "gl": 928,
-        "stb_w": 9,
+        "sw": 86,
+        "sl": 119,
+        "gw": 738,
+        "gl": 938,
+        "stb_w": 10,
         "stb_l": 2,
         "tb_w": 2,
         "tb_l": 4,
-        "s3_w": 20,
+        "s3_w": 21,
         "s3_l": 7,
         "bagels_w": 7,
         "bagels_l": 19
@@ -17372,11 +17372,11 @@
           "lbl": "Automne 2026",
           "div": "Division 2",
           "dr": 2,
-          "rk": 4,
-          "j": 7,
-          "ds": 3,
-          "dg": 19,
-          "pts": 20
+          "rk": 3,
+          "j": 8,
+          "ds": 4,
+          "dg": 20,
+          "pts": 23
         }
       ],
       "current_div": "Division 2",
@@ -17656,7 +17656,7 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 6,
+          "rk": 7,
           "j": 6,
           "ds": -3,
           "dg": -5,
@@ -18344,7 +18344,7 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 9,
+          "rk": 10,
           "j": 6,
           "ds": -4,
           "dg": -16,
@@ -18471,19 +18471,19 @@
       "first_season": "Été 2023",
       "seasons_count": 12,
       "stats": {
-        "m": 81,
+        "m": 82,
         "w": 45,
-        "l": 36,
-        "sw": 99,
-        "sl": 85,
-        "gw": 743,
-        "gl": 713,
+        "l": 37,
+        "sw": 100,
+        "sl": 87,
+        "gw": 752,
+        "gl": 723,
         "stb_w": 8,
-        "stb_l": 6,
+        "stb_l": 7,
         "tb_w": 3,
         "tb_l": 4,
         "s3_w": 13,
-        "s3_l": 10,
+        "s3_l": 11,
         "bagels_w": 11,
         "bagels_l": 10
       },
@@ -18627,10 +18627,10 @@
           "div": "Division 8",
           "dr": 8,
           "rk": 9,
-          "j": 5,
-          "ds": -5,
-          "dg": -14,
-          "pts": 7
+          "j": 6,
+          "ds": -6,
+          "dg": -15,
+          "pts": 8
         }
       ],
       "current_div": "Division 8",
@@ -18649,18 +18649,18 @@
       "first_season": "Printemps 2023",
       "seasons_count": 12,
       "stats": {
-        "m": 61,
-        "w": 25,
+        "m": 62,
+        "w": 26,
         "l": 36,
-        "sw": 57,
-        "sl": 80,
-        "gw": 531,
-        "gl": 611,
-        "stb_w": 7,
+        "sw": 59,
+        "sl": 81,
+        "gw": 539,
+        "gl": 619,
+        "stb_w": 8,
         "stb_l": 6,
         "tb_w": 3,
         "tb_l": 9,
-        "s3_w": 9,
+        "s3_w": 10,
         "s3_l": 8,
         "bagels_w": 4,
         "bagels_l": 4
@@ -18804,11 +18804,11 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 4,
-          "j": 7,
-          "ds": 5,
+          "rk": 3,
+          "j": 8,
+          "ds": 6,
           "dg": 17,
-          "pts": 19
+          "pts": 22
         }
       ],
       "current_div": "Division 5",
@@ -19086,11 +19086,11 @@
           "lbl": "Automne 2026",
           "div": "Division 10",
           "dr": 10,
-          "rk": 3,
+          "rk": 2,
           "j": 9,
           "ds": 8,
           "dg": 30,
-          "pts": 24
+          "pts": 25
         }
       ],
       "current_div": "Division 10",
@@ -19302,7 +19302,7 @@
           "j": 9,
           "ds": -8,
           "dg": -28,
-          "pts": 15
+          "pts": 16
         }
       ],
       "current_div": "Division 3",
@@ -19603,18 +19603,18 @@
       "first_season": "Hiver 2024",
       "seasons_count": 10,
       "stats": {
-        "m": 71,
-        "w": 53,
+        "m": 73,
+        "w": 55,
         "l": 18,
-        "sw": 107,
-        "sl": 45,
-        "gw": 727,
-        "gl": 495,
-        "stb_w": 8,
+        "sw": 111,
+        "sl": 46,
+        "gw": 741,
+        "gl": 498,
+        "stb_w": 9,
         "stb_l": 2,
         "tb_w": 5,
         "tb_l": 4,
-        "s3_w": 10,
+        "s3_w": 11,
         "s3_l": 4,
         "bagels_w": 10,
         "bagels_l": 2
@@ -19734,11 +19734,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 8,
-          "j": 3,
-          "ds": 6,
-          "dg": 21,
-          "pts": 9
+          "rk": 4,
+          "j": 5,
+          "ds": 9,
+          "dg": 32,
+          "pts": 15
         }
       ],
       "current_div": "Division 1",
@@ -19854,7 +19854,7 @@
           "j": 9,
           "ds": 13,
           "dg": 63,
-          "pts": 26
+          "pts": 27
         }
       ],
       "current_div": "Division 12 (Accès)",
@@ -19919,13 +19919,13 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 109,
-        "w": 35,
+        "m": 110,
+        "w": 36,
         "l": 74,
-        "sw": 87,
+        "sw": 89,
         "sl": 164,
-        "gw": 859,
-        "gl": 1128,
+        "gw": 871,
+        "gl": 1133,
         "stb_w": 10,
         "stb_l": 16,
         "tb_w": 4,
@@ -20099,10 +20099,10 @@
           "div": "Division 9",
           "dr": 9,
           "rk": 4,
-          "j": 6,
-          "ds": 3,
-          "dg": 16,
-          "pts": 17
+          "j": 7,
+          "ds": 5,
+          "dg": 23,
+          "pts": 20
         }
       ],
       "current_div": "Division 9",
@@ -20216,7 +20216,7 @@
           "lbl": "Automne 2026",
           "div": "Division 2",
           "dr": 2,
-          "rk": 6,
+          "rk": 7,
           "j": 8,
           "ds": -2,
           "dg": -2,
@@ -20558,11 +20558,11 @@
           "lbl": "Automne 2026",
           "div": "Division 5",
           "dr": 5,
-          "rk": 6,
+          "rk": 7,
           "j": 9,
           "ds": -14,
           "dg": -42,
-          "pts": 13
+          "pts": 14
         }
       ],
       "current_div": "Division 5",
@@ -21542,7 +21542,7 @@
           "j": 9,
           "ds": 18,
           "dg": 70,
-          "pts": 30
+          "pts": 31
         }
       ],
       "current_div": "Division 3",
@@ -22738,7 +22738,7 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 9,
+          "rk": 10,
           "j": 5,
           "ds": -8,
           "dg": -34,
@@ -23470,11 +23470,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 4,
+          "rk": 6,
           "j": 9,
           "ds": -13,
           "dg": -48,
-          "pts": 14
+          "pts": 15
         }
       ],
       "current_div": "Division 1",
@@ -23670,7 +23670,7 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 3,
+          "rk": 7,
           "j": 7,
           "ds": 0,
           "dg": 2,
@@ -23876,7 +23876,7 @@
           "j": 9,
           "ds": -16,
           "dg": -46,
-          "pts": 12
+          "pts": 13
         }
       ],
       "current_div": "Division 3",
@@ -25857,13 +25857,13 @@
       "first_season": "Automne 2023",
       "seasons_count": 11,
       "stats": {
-        "m": 88,
+        "m": 89,
         "w": 34,
-        "l": 54,
+        "l": 55,
         "sw": 74,
-        "sl": 122,
-        "gw": 725,
-        "gl": 919,
+        "sl": 124,
+        "gw": 729,
+        "gl": 931,
         "stb_w": 6,
         "stb_l": 2,
         "tb_w": 6,
@@ -26000,11 +26000,11 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 7,
-          "j": 5,
-          "ds": -7,
-          "dg": -31,
-          "pts": 9
+          "rk": 8,
+          "j": 6,
+          "ds": -9,
+          "dg": -39,
+          "pts": 10
         }
       ],
       "current_div": "Division 9",
@@ -26069,13 +26069,13 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 98,
-        "w": 45,
+        "m": 99,
+        "w": 46,
         "l": 53,
-        "sw": 108,
+        "sw": 110,
         "sl": 118,
-        "gw": 966,
-        "gl": 973,
+        "gw": 979,
+        "gl": 981,
         "stb_w": 5,
         "stb_l": 8,
         "tb_w": 4,
@@ -26248,11 +26248,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 7,
-          "j": 6,
-          "ds": 1,
-          "dg": 8,
-          "pts": 12
+          "rk": 5,
+          "j": 7,
+          "ds": 3,
+          "dg": 13,
+          "pts": 15
         }
       ],
       "current_div": "Division 1",
@@ -27422,7 +27422,7 @@
           "j": 9,
           "ds": -2,
           "dg": -22,
-          "pts": 20
+          "pts": 21
         }
       ],
       "current_div": "Division 3",
@@ -27441,16 +27441,16 @@
       "first_season": "Automne 2024",
       "seasons_count": 7,
       "stats": {
-        "m": 37,
-        "w": 28,
+        "m": 38,
+        "w": 29,
         "l": 9,
-        "sw": 59,
+        "sw": 61,
         "sl": 20,
-        "gw": 397,
-        "gl": 220,
+        "gw": 410,
+        "gl": 227,
         "stb_w": 1,
         "stb_l": 2,
-        "tb_w": 0,
+        "tb_w": 1,
         "tb_l": 0,
         "s3_w": 2,
         "s3_l": 3,
@@ -27536,11 +27536,11 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 6,
-          "j": 6,
-          "ds": -2,
-          "dg": -1,
-          "pts": 10
+          "rk": 5,
+          "j": 7,
+          "ds": 0,
+          "dg": 5,
+          "pts": 13
         }
       ],
       "current_div": "Division 9",
@@ -27618,7 +27618,7 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 2,
+          "rk": 3,
           "j": 7,
           "ds": 6,
           "dg": 21,
@@ -28253,13 +28253,13 @@
       "first_season": "Automne 2025",
       "seasons_count": 4,
       "stats": {
-        "m": 28,
-        "w": 12,
+        "m": 29,
+        "w": 13,
         "l": 16,
-        "sw": 29,
+        "sw": 31,
         "sl": 35,
-        "gw": 255,
-        "gl": 291,
+        "gw": 267,
+        "gl": 295,
         "stb_w": 3,
         "stb_l": 2,
         "tb_w": 2,
@@ -28312,11 +28312,11 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 3,
-          "j": 6,
-          "ds": 4,
-          "dg": 13,
-          "pts": 17
+          "rk": 2,
+          "j": 7,
+          "ds": 6,
+          "dg": 21,
+          "pts": 20
         }
       ],
       "current_div": "Division 9",
@@ -28337,18 +28337,18 @@
       "first_season": "Hiver 2024",
       "seasons_count": 10,
       "stats": {
-        "m": 66,
-        "w": 27,
+        "m": 67,
+        "w": 28,
         "l": 39,
-        "sw": 64,
-        "sl": 84,
-        "gw": 590,
-        "gl": 648,
-        "stb_w": 6,
+        "sw": 66,
+        "sl": 85,
+        "gw": 600,
+        "gl": 657,
+        "stb_w": 7,
         "stb_l": 7,
         "tb_w": 5,
         "tb_l": 8,
-        "s3_w": 6,
+        "s3_w": 7,
         "s3_l": 10,
         "bagels_w": 4,
         "bagels_l": 5
@@ -28468,11 +28468,11 @@
           "lbl": "Automne 2026",
           "div": "Division 9",
           "dr": 9,
-          "rk": 8,
-          "j": 5,
-          "ds": -5,
-          "dg": -15,
-          "pts": 7
+          "rk": 7,
+          "j": 6,
+          "ds": -4,
+          "dg": -14,
+          "pts": 10
         }
       ],
       "current_div": "Division 9",
@@ -28491,13 +28491,13 @@
       "first_season": "Hiver 2023",
       "seasons_count": 14,
       "stats": {
-        "m": 106,
+        "m": 107,
         "w": 64,
-        "l": 42,
+        "l": 43,
         "sw": 139,
-        "sl": 100,
-        "gw": 1103,
-        "gl": 941,
+        "sl": 102,
+        "gw": 1111,
+        "gl": 954,
         "stb_w": 9,
         "stb_l": 4,
         "tb_w": 8,
@@ -28670,11 +28670,11 @@
           "lbl": "Automne 2026",
           "div": "Division 1",
           "dr": 1,
-          "rk": 2,
-          "j": 6,
-          "ds": 4,
-          "dg": 13,
-          "pts": 18
+          "rk": 3,
+          "j": 7,
+          "ds": 2,
+          "dg": 8,
+          "pts": 19
         }
       ],
       "current_div": "Division 1",
@@ -29064,7 +29064,7 @@
           "j": 9,
           "ds": -7,
           "dg": -24,
-          "pts": 18
+          "pts": 19
         }
       ],
       "current_div": "Division 8",
@@ -29083,13 +29083,13 @@
       "first_season": "Été 2023",
       "seasons_count": 12,
       "stats": {
-        "m": 69,
-        "w": 69,
+        "m": 70,
+        "w": 70,
         "l": 0,
-        "sw": 138,
+        "sw": 140,
         "sl": 0,
-        "gw": 830,
-        "gl": 231,
+        "gw": 842,
+        "gl": 234,
         "stb_w": 0,
         "stb_l": 0,
         "tb_w": 1,
@@ -29238,11 +29238,11 @@
           "lbl": "Automne 2026",
           "div": "Division Étoile",
           "dr": 0,
-          "rk": 7,
-          "j": 4,
-          "ds": 8,
-          "dg": 30,
-          "pts": 12
+          "rk": 4,
+          "j": 5,
+          "ds": 10,
+          "dg": 39,
+          "pts": 15
         }
       ],
       "current_div": "Division Étoile",
@@ -29335,7 +29335,7 @@
           "j": 9,
           "ds": -17,
           "dg": -59,
-          "pts": 12
+          "pts": 13
         }
       ],
       "current_div_rank": 2
@@ -29381,7 +29381,7 @@
           "j": 9,
           "ds": 12,
           "dg": 38,
-          "pts": 25
+          "pts": 26
         }
       ],
       "current_div_rank": 3
@@ -29469,7 +29469,7 @@
           "lbl": "Automne 2026",
           "div": "Division 6",
           "dr": 6,
-          "rk": 3,
+          "rk": 4,
           "j": 7,
           "ds": 0,
           "dg": 3,
@@ -29519,7 +29519,7 @@
           "j": 9,
           "ds": 12,
           "dg": 46,
-          "pts": 28
+          "pts": 29
         }
       ],
       "current_div_rank": 10
@@ -29657,7 +29657,7 @@
           "j": 11,
           "ds": 9,
           "dg": 36,
-          "pts": 30
+          "pts": 31
         }
       ],
       "current_div_rank": 12
@@ -29749,7 +29749,7 @@
           "j": 9,
           "ds": 6,
           "dg": 26,
-          "pts": 22
+          "pts": 23
         }
       ],
       "current_div_rank": 12
@@ -29795,7 +29795,7 @@
           "j": 9,
           "ds": -12,
           "dg": -66,
-          "pts": 16
+          "pts": 17
         }
       ],
       "current_div_rank": 12
@@ -192101,7 +192101,7 @@
       "st": "ligue",
       "div": "Division 4",
       "dr": 4,
-      "rd": "Journée 1",
+      "rd": "Journée 6",
       "p1": 179,
       "p2": 115,
       "w": 179,
@@ -192130,7 +192130,7 @@
       "st": "ligue",
       "div": "Division 1",
       "dr": 1,
-      "rd": "Journée 3",
+      "rd": "Journée 9",
       "p1": 19,
       "p2": 199,
       "w": 19,
@@ -192308,7 +192308,7 @@
       "st": "ligue",
       "div": "Division 6",
       "dr": 6,
-      "rd": "Journée 2",
+      "rd": "Journée 9",
       "p1": 256,
       "p2": 27,
       "w": 256,
@@ -192511,7 +192511,7 @@
       "st": "ligue",
       "div": "Division 5",
       "dr": 5,
-      "rd": "Journée 1",
+      "rd": "Journée 7",
       "p1": 40,
       "p2": 21,
       "w": 40,
@@ -192540,7 +192540,7 @@
       "st": "ligue",
       "div": "Division 12 (Accès)",
       "dr": 12,
-      "rd": "Journée 1",
+      "rd": "Journée 15",
       "p1": 167,
       "p2": 266,
       "w": 167,
@@ -192685,7 +192685,7 @@
       "st": "ligue",
       "div": "Division 6",
       "dr": 6,
-      "rd": "Journée 8",
+      "rd": "Journée 2",
       "p1": 256,
       "p2": 141,
       "w": 256,
@@ -192753,7 +192753,7 @@
       "st": "ligue",
       "div": "Division 1",
       "dr": 1,
-      "rd": "Journée 1",
+      "rd": "Journée 5",
       "p1": 227,
       "p2": 19,
       "w": 227,
@@ -192782,7 +192782,7 @@
       "st": "ligue",
       "div": "Division 3",
       "dr": 3,
-      "rd": "Journée 7",
+      "rd": "Journée 8",
       "p1": 181,
       "p2": 9,
       "w": 181,
@@ -192989,7 +192989,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 1",
+      "rd": "Journée 3",
       "p1": 105,
       "p2": 16,
       "w": 105,
@@ -193018,7 +193018,7 @@
       "st": "ligue",
       "div": "Division 1",
       "dr": 1,
-      "rd": "Journée 9",
+      "rd": "Journée 3",
       "p1": 102,
       "p2": 199,
       "w": 102,
@@ -193177,7 +193177,7 @@
       "st": "ligue",
       "div": "Division 1",
       "dr": 1,
-      "rd": "Journée 9",
+      "rd": "Journée 3",
       "p1": 7,
       "p2": 19,
       "w": 7,
@@ -193245,7 +193245,7 @@
       "st": "ligue",
       "div": "Division 3",
       "dr": 3,
-      "rd": "Journée 8",
+      "rd": "Journée 7",
       "p1": 254,
       "p2": 9,
       "w": 254,
@@ -193274,7 +193274,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 5",
+      "rd": "Journée 8",
       "p1": 201,
       "p2": 121,
       "w": 201,
@@ -193303,7 +193303,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 4",
+      "rd": "Journée 8",
       "p1": 61,
       "p2": 30,
       "w": 61,
@@ -193467,7 +193467,7 @@
       "st": "ligue",
       "div": "Division 9",
       "dr": 9,
-      "rd": "Journée 4",
+      "rd": "Journée 7",
       "p1": 238,
       "p2": 237,
       "w": 238,
@@ -193646,7 +193646,7 @@
       "st": "ligue",
       "div": "Division 3",
       "dr": 3,
-      "rd": "Journée 10",
+      "rd": "Journée 8",
       "p1": 254,
       "p2": 123,
       "w": 254,
@@ -193750,7 +193750,7 @@
       "st": "ligue",
       "div": "Division 11",
       "dr": 11,
-      "rd": "Journée 1",
+      "rd": "Journée 6",
       "p1": 207,
       "p2": 241,
       "w": 207,
@@ -193865,7 +193865,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 2",
+      "rd": "Journée 5",
       "p1": 105,
       "p2": 121,
       "w": 105,
@@ -193904,7 +193904,7 @@
       "st": "ligue",
       "div": "Division 9",
       "dr": 9,
-      "rd": "Journée 3",
+      "rd": "Journée 8",
       "p1": 15,
       "p2": 246,
       "w": 15,
@@ -194003,7 +194003,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 8",
+      "rd": "Journée 1",
       "p1": 105,
       "p2": 61,
       "w": 105,
@@ -194162,7 +194162,7 @@
       "st": "ligue",
       "div": "Division 9",
       "dr": 9,
-      "rd": "Journée 7",
+      "rd": "Journée 9",
       "p1": 237,
       "p2": 225,
       "w": 237,
@@ -194278,7 +194278,7 @@
       "st": "ligue",
       "div": "Division 11",
       "dr": 11,
-      "rd": "Journée 10",
+      "rd": "Journée 1",
       "p1": 207,
       "p2": 189,
       "w": 207,
@@ -194307,7 +194307,7 @@
       "st": "ligue",
       "div": "Division Étoile",
       "dr": 0,
-      "rd": "Journée 5",
+      "rd": "Journée 2",
       "p1": 105,
       "p2": 128,
       "w": 105,
@@ -194334,7 +194334,7 @@
       "st": "ligue",
       "div": "Division 3",
       "dr": 3,
-      "rd": "Journée 10",
+      "rd": "Journée 7",
       "p1": 181,
       "p2": 77,
       "w": 181,
@@ -194363,7 +194363,7 @@
       "st": "ligue",
       "div": "Division 2",
       "dr": 2,
-      "rd": "Journée 4",
+      "rd": "Journée 5",
       "p1": 252,
       "p2": 74,
       "w": 252,
@@ -194392,7 +194392,7 @@
       "st": "ligue",
       "div": "Division 5",
       "dr": 5,
-      "rd": "Journée 7",
+      "rd": "Journée 1",
       "p1": 21,
       "p2": 47,
       "w": 21,
@@ -194422,6 +194422,560 @@
         10,
         8
       ]
+    },
+    {
+      "id": 5323,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 9",
+      "dr": 9,
+      "rd": "Journée 1",
+      "p1": 246,
+      "p2": 10,
+      "w": 246,
+      "s": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        13,
+        11
+      ]
+    },
+    {
+      "id": 5324,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 1",
+      "dr": 1,
+      "rd": "Journée 9",
+      "p1": 7,
+      "p2": 102,
+      "w": 7,
+      "s": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5325,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 1",
+      "dr": 1,
+      "rd": "Journée 2",
+      "p1": 165,
+      "p2": 7,
+      "w": 165,
+      "s": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5326,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division Étoile",
+      "dr": 0,
+      "rd": "Journée 1",
+      "p1": 251,
+      "p2": 16,
+      "w": 251,
+      "s": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5327,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 9",
+      "dr": 9,
+      "rd": "Journée 7",
+      "p1": 245,
+      "p2": 225,
+      "w": 245,
+      "s": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5328,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 9",
+      "dr": 9,
+      "rd": "Journée 8",
+      "p1": 237,
+      "p2": 10,
+      "w": 237,
+      "s": [
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5329,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 5",
+      "dr": 5,
+      "rd": "Journée 7",
+      "p1": 100,
+      "p2": 47,
+      "w": 100,
+      "s": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        13,
+        11
+      ]
+    },
+    {
+      "id": 5330,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 1",
+      "dr": 1,
+      "rd": "Journée 8",
+      "p1": 165,
+      "p2": 102,
+      "w": 165,
+      "s": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          13,
+          11
+        ]
+      ]
+    },
+    {
+      "id": 5331,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 6",
+      "dr": 6,
+      "rd": "Journée 8",
+      "p1": 141,
+      "p2": 95,
+      "w": 141,
+      "s": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": 5332,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 8",
+      "dr": 8,
+      "rd": "Journée 4",
+      "p1": 109,
+      "p2": 155,
+      "w": 109,
+      "s": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": 5333,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 9",
+      "dr": 9,
+      "rd": "Journée 9",
+      "p1": 169,
+      "p2": 10,
+      "w": 169,
+      "s": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5334,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division Étoile",
+      "dr": 0,
+      "rd": "Journée 4",
+      "p1": 30,
+      "p2": 121,
+      "w": 30,
+      "s": [
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": 5335,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 1",
+      "dr": 1,
+      "rd": "Journée 8",
+      "p1": 227,
+      "p2": 247,
+      "w": 227,
+      "s": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
+    },
+    {
+      "id": 5336,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 5",
+      "dr": 5,
+      "rd": "Journée 2",
+      "p1": 156,
+      "p2": 69,
+      "w": 156,
+      "s": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": 5337,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 2",
+      "dr": 2,
+      "rd": "Journée 2",
+      "p1": 145,
+      "p2": 4,
+      "w": 145,
+      "s": [
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sw": [
+        2,
+        1
+      ],
+      "f": [
+        "stb"
+      ],
+      "dt": "2026-11-30",
+      "stb": [
+        10,
+        6
+      ]
+    },
+    {
+      "id": 5338,
+      "sid": "s14",
+      "ord": 14,
+      "sl": "Automne 2026",
+      "st": "ligue",
+      "div": "Division 1",
+      "dr": 1,
+      "rd": "Journée 6",
+      "p1": 102,
+      "p2": 19,
+      "w": 102,
+      "s": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "sw": [
+        2,
+        0
+      ],
+      "f": [],
+      "dt": "2026-11-30"
     }
   ],
   "top_rivalries": [
@@ -194482,6 +195036,13 @@
       "w2": 5
     },
     {
+      "p1": 4,
+      "p2": 145,
+      "n": 7,
+      "w1": 0,
+      "w2": 7
+    },
+    {
       "p1": 30,
       "p2": 251,
       "n": 7,
@@ -194529,13 +195090,6 @@
       "n": 7,
       "w1": 4,
       "w2": 3
-    },
-    {
-      "p1": 4,
-      "p2": 145,
-      "n": 6,
-      "w1": 0,
-      "w2": 6
     },
     {
       "p1": 30,
